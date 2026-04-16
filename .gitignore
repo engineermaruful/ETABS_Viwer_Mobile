@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Flet build and dist folders
+build/
+dist/
+
+# Structural files (Only upload small samples if needed)
+*.edb
+*.fdb
+*.bak
+
+# OS specific files
+.DS_Store
+Thumbs.db
